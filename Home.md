@@ -10,3 +10,6 @@ Boss Bar Message provides an easy to understand way of sending messages to playe
 ![Example 3](https://i.imgur.com/f7XDjT8.png)
 
 ![Example 4](https://i.imgur.com/sPm5Yeh.png)
+
+## [Commands](Commands)
+## [Placeholders](Placeholders)
