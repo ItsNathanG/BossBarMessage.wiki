@@ -11,7 +11,7 @@ All commands in the plugin require the permission `bossbarmessage.admin`.
 
 ## Sending a Boss Bar
 
-Sending a basic boss bar is very easy! By default, the bar is sent to everyone on the server. You may use color codes and [placeholders]() in the messages.
+Sending a basic boss bar is very easy! By default, the bar is sent to everyone on the server. You may use color codes and [placeholders](../Placeholders) in the messages.
 
 ### Basic Example
 
